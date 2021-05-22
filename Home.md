@@ -9,7 +9,7 @@
 **채팅**
 | 뷰 | Method | 기능 | URL |
 | ----- | ---- | ---- | ---- |
-|  | GET | [질문 받기]() | /question| 
+|  | GET | [질문 받기](https://github.com/Goldfish-Server/3sec-Goldfish/wiki/%EC%A7%88%EB%AC%B8%EB%B0%9B%EA%B8%B0) | /question| 
 |  | POST | [질문에 대한 답 주기]() | /question| 
 |  | GET | [글 조회]() | /post| 
 |  | PUT | [좋아요]() | /post/:postidx| 
