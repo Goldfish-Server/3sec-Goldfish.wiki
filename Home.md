@@ -14,7 +14,7 @@
 |  | GET | [글 조회]() | /post| 
 |  | PUT | [좋아요]() | /post/:postidx| 
 |  | POST | [그룹 만들기]() | /group | 
-|  | GET | [그룹조회]() | /group | 
+|  | GET | [그룹조회](https://github.com/Goldfish-Server/3sec-Goldfish/wiki/%EA%B7%B8%EB%A3%B9%EC%A1%B0%ED%9A%8C) | /group | 
 
 
 
