@@ -10,7 +10,7 @@
 | 뷰 | Method | 기능 | URL |
 | ----- | ---- | ---- | ---- |
 |  | GET | [질문 받기](https://github.com/Goldfish-Server/3sec-Goldfish/wiki/%EC%A7%88%EB%AC%B8%EB%B0%9B%EA%B8%B0) | /question| 
-|  | POST | [질문에 대한 답 주기]() | /question| 
+|  | POST | [질문에 대한 답 주기](https://github.com/Goldfish-Server/3sec-Goldfish/wiki/%EC%A7%88%EB%AC%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%B5-%EC%A3%BC%EA%B8%B0) | /question| 
 |  | GET | [글 조회]() | /post| 
 |  | PUT | [좋아요]() | /post/:postidx| 
 |  | POST | [그룹 만들기]() | /group | 
